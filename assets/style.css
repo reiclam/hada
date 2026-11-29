@@ -241,8 +241,15 @@ th {
 }
 
 td.price, td.cost {
-  white-space: nowrap;
   font-weight: 700;
+}
+
+td.cost {
+  white-space: nowrap;
+}
+
+th:first-child, td:first-child {
+  min-width: 190px;
 }
 
 td.cost {
