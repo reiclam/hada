@@ -1,0 +1,389 @@
+/* 大人の肌の相談室 — 共通スタイル
+   白ベース / 余白 / アクセント1色（深い緑 #1a5d3a）/ 角丸なし */
+
+:root {
+  --accent: #1a5d3a;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --line: #d9d9d9;
+  --bg: #ffffff;
+  --bg-soft: #f6f8f6;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", YuGothic, "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  border-bottom: 3px solid var(--accent);
+  padding: 20px 0 16px;
+}
+
+.site-header .inner,
+.site-nav .inner,
+main .inner,
+.site-footer .inner {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+}
+
+.site-name a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-tagline {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.site-nav {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.site-nav a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* ---------- 本文 ---------- */
+main {
+  padding: 48px 0 64px;
+}
+
+h1 {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  margin: 0 0 24px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin: 56px 0 16px;
+  padding-left: 14px;
+  border-left: 6px solid var(--accent);
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 36px 0 10px;
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+.lead {
+  font-size: 18px;
+  line-height: 2;
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+strong.num {
+  color: var(--accent);
+}
+
+/* 結論を先に置くボックス */
+.answer {
+  border: 2px solid var(--accent);
+  padding: 24px 26px;
+  margin: 28px 0;
+  background: var(--bg);
+}
+
+.answer .answer-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+
+.answer p:last-child {
+  margin-bottom: 0;
+}
+
+.answer .big {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+/* 汎用ボックス */
+.box {
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  padding: 22px 26px;
+  margin: 28px 0;
+}
+
+.box p:last-child {
+  margin-bottom: 0;
+}
+
+/* 準備中プレースホルダ */
+.pending {
+  border: 1px dashed var(--accent);
+  padding: 18px 22px;
+  margin: 24px 0;
+  background: var(--bg);
+}
+
+.pending .pending-label {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 2px 10px;
+  margin-bottom: 8px;
+}
+
+.pending p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ---------- 表 ---------- */
+.table-wrap {
+  overflow-x: auto;
+  margin: 24px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 560px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+th, td {
+  border: 1px solid var(--line);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: var(--bg-soft);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+td.price, td.cost {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+td.cost {
+  color: var(--accent);
+}
+
+/* ---------- 導線カード ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 28px 0;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  padding: 22px 24px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.card a {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ---------- リスト ---------- */
+ul.check {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+}
+
+ul.check li {
+  padding: 10px 0 10px 28px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+
+ul.check li::before {
+  content: "■";
+  color: var(--accent);
+  font-size: 11px;
+  position: absolute;
+  left: 2px;
+  top: 16px;
+}
+
+ol.steps li {
+  margin-bottom: 10px;
+}
+
+/* ---------- フッター ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0 48px;
+  background: var(--bg-soft);
+}
+
+.site-footer nav ul {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+
+.site-footer nav a {
+  color: var(--ink);
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.site-footer nav a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.site-footer p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0 0 10px;
+  line-height: 1.8;
+}
+
+/* ---------- スマホ ---------- */
+@media (max-width: 640px) {
+  body {
+    font-size: 15px;
+  }
+
+  .site-name {
+    font-size: 22px;
+  }
+
+  main {
+    padding: 32px 0 48px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  h2 {
+    font-size: 21px;
+    margin-top: 44px;
+  }
+
+  .answer {
+    padding: 18px 18px;
+  }
+
+  .answer .big {
+    font-size: 19px;
+  }
+
+  .box, .card {
+    padding: 18px 18px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 14px;
+    min-width: 520px;
+  }
+
+  th, td {
+    padding: 10px 10px;
+  }
+}
