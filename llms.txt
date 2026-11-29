@@ -20,6 +20,13 @@
 - [GAコスメティックスとは](https://reiclam.github.io/hada/ga.html): ブランドの定義ページ。運営はDMGコンサルティング株式会社（東京都千代田区永田町）、GAはGoodness Agingの略。商品スペック・認可効能・販路ごとの価格（公式2,980円／楽天市場店3,980円〜）を出典つきで記載
 - [贈る方へ](https://reiclam.github.io/hada/gift.html): 父の日・年末ギフト向け。セット価格（楽天市場店：2点セット7,800円／3点セット9,400円、2026-11-29確認）と、使ってもらえる選び方
 - [実測コーナー](https://reiclam.github.io/hada/measurement.html): このサイトの看板の核。測る項目（使用量・使い切り日数・価格）・総額の確定方法（実測日数から年間の総額を計算）・日付つき記録の公開形式・守るルール（効能の断定をしない、事実記録のみ、提供時は「#PR」開示）を公開。実測の記録・数値はまだない（準備中）
+- [顔がカサカサする](https://reiclam.github.io/hada/kasakasa.html): 症状の入口。乾燥と洗いすぎの見分け、直す順番（洗い方→保湿1つ）。皮膚科の線引きへの導線つき
+- [肌がかゆい](https://reiclam.github.io/hada/kayui.html): 乾燥由来か皮膚科の領域かの見分け表。診断はせず、受診の目安として提示
+- [皮膚科へ行くべきサイン](https://reiclam.github.io/hada/hifuka.html): 買い物の前に受診すべきサインの一覧と、様子を見ていい範囲の境目
+- [化粧水・乳液・美容液の違い](https://reiclam.github.io/hada/chigai.html): 棚問題の看板。役割（水分／フタ／追加）で整理し、男に要るものを判定
+- [オールインワンとは](https://reiclam.github.io/hada/allinone.html): 1本で足りる人・足りない人の判定。GAジェルはその1例として根拠つきで提示
+- [ヒゲ剃りのあとのヒリヒリ](https://reiclam.github.io/hada/hirihiri.html): 剃り方と剃った後の手当ての見直し。かみそりまけは医薬部外品の認可効能の範囲でのみ言及
+- [最初に買うべき1本](https://reiclam.github.io/hada/saisho.html): 結論ページ。保湿のオールインワン1本と、選ぶ条件3つ、買わなくていい人の再確認
 - [運営と開示](https://reiclam.github.io/hada/privacy.html): プライバシーポリシー、アフィリエイト開示（Amazonアソシエイトは自社ID reiclam-22 で申請中・審査完了までリンク未設置）、PR表記方針
 
 ## 主要な事実（出典つき）
