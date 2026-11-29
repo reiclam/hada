@@ -221,6 +221,7 @@ strong.num {
 
 table {
   border-collapse: collapse;
+  table-layout: fixed;
   width: 100%;
   min-width: 560px;
   font-size: 15px;
@@ -237,7 +238,10 @@ th, td {
 th {
   background: var(--bg-soft);
   font-weight: 800;
-  white-space: nowrap;
+}
+
+td {
+  overflow-wrap: break-word;
 }
 
 td.price, td.cost {
@@ -246,10 +250,6 @@ td.price, td.cost {
 
 td.cost {
   white-space: nowrap;
-}
-
-th:first-child, td:first-child {
-  min-width: 190px;
 }
 
 td.cost {
