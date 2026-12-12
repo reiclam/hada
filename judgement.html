@@ -115,7 +115,7 @@
       </ul>
     </div>
 
-    <h2>では、買う条件とは何か</h2>
+    <h2 id="hada-final">では、買う条件とは何か</h2>
     <p>ここまでを通り抜けた方、つまり「困りごとがある」「手順を変えても残る」「1本で済ませたい・医薬部外品であることに意味がある」——この3つがそろった方が、買うことを検討する段階です。その場合も、いきなり決めずに数字で確かめてください。</p>
     <ul class="check">
       <li>時間と総額はどうか → <a href="cost.html">時間と総額</a>（GAのジェルは1本で約2か月・仮。総額は買う場所で変わります）</li>
@@ -150,5 +150,23 @@
   </div>
 </footer>
 
+
+<script>
+(function(){
+  var target = document.getElementById('hada-final');
+  if(!target || !('IntersectionObserver' in window)) return;
+  var done = false;
+  var ob = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting && !done){
+        done = true;
+        if(typeof gtag === 'function'){ gtag('event','helped_action',{site:'hada',action:'judgement_reached'}); }
+        ob.disconnect();
+      }
+    });
+  },{threshold:0.2});
+  ob.observe(target);
+})();
+</script>
 </body>
 </html>
